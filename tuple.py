@@ -1,0 +1,13 @@
+L1 = () #empty tuple 
+L2 = (1,2,3,4,5,6)
+L3 = ("c program" , "java ","python")
+print(L1)
+print(L2[2])
+print(L3[1:3])
+t = (2,3,4,4,5,6)
+print(max(t))
+print(min(t))
+print(sum(t))
+print(len(t))
+print(t.count(4))
+print(t.index(3))
